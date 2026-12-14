@@ -56,6 +56,10 @@ opera_software:
     excerpt: "Python wrapper for the ocean general circulation model NEMO v5.0.1 — drive the Fortran time loop and exchange model variables from Python."
     url: "https://github.com/IGE-OPERA/Aronnax"
     btn_label: "Learn more"
+  - title: "SWOT-OMIP"
+    excerpt: "Open protocol and tools for fostering the comparison of ocean models with SWOT satellite data."
+    url: "https://github.com/IGE-OPERA/swot-omip"
+    btn_label: "Learn more"
 ---
 
 # Software
@@ -72,9 +76,4 @@ environmental science:
 Our own open-source tools, developed in the open in the
 [IGE-OPERA GitHub organisation](https://github.com/IGE-OPERA?view_as=public):
 
-{% include cards_grid.html items=page.opera_software rows=true %}
-
-## More on our GitHub
-
-- **[swot-omip](https://github.com/IGE-OPERA/swot-omip)** — leveraging SWOT ocean data to assess ocean circulation models
-- **[ocean-sea-ice-emulators-living-review](https://github.com/IGE-OPERA/ocean-sea-ice-emulators-living-review)** — a living review of deep emulators for ocean and sea-ice modelling and forecasting
+{% include cards_grid.html items=page.opera_software square=true %}

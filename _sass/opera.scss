@@ -614,6 +614,45 @@ h1, h2, h3, h4, h5, h6,
 }
 
 
+// -- Square text-only boxes (OPERA software) ------------------------
+// Responsive grid: 1-3 square boxes per row depending on device width.
+
+.feature__wrapper--squares {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+
+  .feature__item {
+    float: none;
+    width: auto;
+    margin-left: 0;
+  }
+
+  .archive__item.card {
+    aspect-ratio: 1 / 1;
+  }
+
+  .card__body {
+    padding: 1.3rem 1.3rem 1.35rem;
+
+    .archive__item-title {
+      font-size: 1.15rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .archive__item-excerpt {
+      font-size: 0.86rem;
+    }
+
+    .card__actions {
+      margin-top: auto;
+      margin-bottom: 0;
+    }
+  }
+}
+
+
 // -- People page photos (scoped: only on the people layout) --------
 
 .layout--people .feature__wrapper .archive__item-teaser {

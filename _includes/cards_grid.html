@@ -11,9 +11,15 @@
   btn_label (optional), meta (optional small text under the title).
   rows   : "true" renders full-width horizontal row cards on desktop
            (image left, text right); stacked cards are kept on narrow screens.
+  square : "true" renders text-only square boxes in a responsive grid
+           (no teaser image), one to three boxes per row depending on
+           the device width.
 {% endcomment %}
 
-<div class="feature__wrapper{% if include.rows %} feature__wrapper--rows{% endif %}">
+{% assign squares = false %}
+{% if include.square %}{% assign squares = true %}{% endif %}
+
+<div class="feature__wrapper{% if include.rows %} feature__wrapper--rows{% endif %}{% if squares %} feature__wrapper--squares{% endif %}">
 
   {% assign items = include.items %}
   {% if include.limit %}
@@ -21,8 +27,9 @@
   {% endif %}
 
   {% for f in items %}
-    <div class="feature__item{% if include.type %}--{{ include.type }}{% endif %}">
+    <div class="feature__item{% if include.type %}--{{ include.type }}{% endif %}{% if squares %} feature__item--square{% endif %}">
       <div class="archive__item card">
+        {% unless squares %}
         {% if f.image_path %}
           <div class="archive__item-teaser card__teaser">
             <img src="{{ f.image_path | relative_url }}" alt="{% if f.alt %}{{ f.alt }}{% else %}{{ f.title }}{% endif %}" loading="lazy">
@@ -32,6 +39,7 @@
             <span class="card__monogram">{{ f.title | truncate: 1, "" | upcase }}</span>
           </div>
         {% endif %}
+        {% endunless %}
 
         <div class="archive__item-body card__body">
           {% if f.title %}

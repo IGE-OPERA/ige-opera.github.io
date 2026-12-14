@@ -8,7 +8,7 @@ layout: opera
 
 **OPERA does open computational earth and climate science, in the context of climate change.**
 
-Our group studies key environmental and climate processes across the **atmosphere**, the **ocean** and the **cryosphere**, with methods rooted in numerical modelling, data science and open science. We develop, calibrate and evaluate process-based models; we explore data-driven and hybrid approaches; and we care about the design of the numerical systems that carry this research.
+Our group studies key environmental and climate processes across the **atmosphere**, the **ocean** and the **cryosphere**, with methods rooted in numerical modelling, data science and open science.
 
 ## Why we work the way we work
 
@@ -22,30 +22,32 @@ Rather than a choice between traditions, we see our group as a small laboratory 
 
 ## Research themes
 
-Our research themes span the components of the Earth system that our group works on:
+Three components of the Earth system, studied **in the context of climate change** — from process understanding to models, data and predictions.
 
-- **Atmosphere** — atmospheric aerosols and chemistry, clouds, atmosphere–surface interactions, from process studies to regional and global modelling,
-- **Ocean** — near-surface ocean processes, air–sea exchanges, ocean modelling and remote sensing,
-- **Cryosphere** — sea ice, snow, glaciers and ice-sheet processes, and their coupling with the ocean and atmosphere.
-
-All of them are addressed **in the context of climate change**: our models, our data-driven tools and our analyses aim at understanding how these components respond to, and feed back on, a changing climate.
+{% include cards_grid.html items=site.data.themes %}
 
 ## Advancing computational methods
 
-Across themes, we develop new methodological material:
+We develop, calibrate and evaluate process-based community models; we explore data-driven and hybrid approaches; and we rethink the design of the numerical systems that carry our science.
 
-- **Improving process-based models** — development, calibration, evaluation and uncertainty quantification of community models.
-- **Exploring data-driven approaches** — hybrid modelling, differentiable programming, neural data assimilation, simulation-based inference, satellite calibration/validation, and AI-assisted research workflows.
-- **Enhancing numerical system design** — modularity and interoperability of models and monitoring systems, and a revisiting of the APIs that geoscientific models expose to their users.
+{% include cards_grid.html items=site.data.methods %}
 
 ## Emerging activities
 
 Beyond our core themes, the group is opening new application domains:
 
-- **Glaciology and paleomagnetism** — with Facundo Sapienza's arrival, OPERA welcomes research on physics-informed machine learning for glacier modelling and on statistical modelling of paleomagnetic and gravity data.
+- **Paleomagnetism** — with Facundo Sapienza's arrival, OPERA welcomes research on statistical modelling of paleomagnetic and gravity data, in the SIDERAL project.
 
 ## Open science
 
 Everything above comes with a commitment to **open source and reproducibility**: our in-house software is developed on [GitHub](https://github.com/IGE-OPERA), our experiment descriptions are reproducible by design, and we regularly assess the reproducibility of the science we publish.
 
-<p class="text-left"><a href="{{ '/projects/' | relative_url }}" class="btn btn--primary">See our projects</a> <a href="{{ '/software/' | relative_url }}" class="btn btn--primary">See our software</a></p>
+<section class="opera-band opera-band--cta">
+
+  <h2 class="opera-band__title">Open science, open tools, open group.</h2>
+  <p class="opera-band__actions">
+    <a href="{{ '/publications/' | relative_url }}" class="btn btn--primary btn--large">Our publications</a>
+    <a href="{{ '/software/' | relative_url }}" class="btn btn--outline btn--large">Our software</a>
+  </p>
+
+</section>

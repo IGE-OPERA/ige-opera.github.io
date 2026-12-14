@@ -45,7 +45,7 @@
           {% endif %}
 
           {% if f.url %}
-            <p class="card__actions"><a href="{{ f.url | relative_url }}" class="btn btn--primary">{{ f.btn_label | default: "Learn more" }}</a></p>
+            <p class="card__actions"><a href="{{ f.url | relative_url }}" class="btn btn--primary"{% if f.url contains 'http' %} target="_blank" rel="noopener"{% endif %}>{{ f.btn_label | default: "Learn more" }}</a></p>
           {% endif %}
         </div>
       </div>

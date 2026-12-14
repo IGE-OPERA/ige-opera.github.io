@@ -113,13 +113,15 @@ h1, h2, h3, h4, h5, h6,
   .card__teaser img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    // show the whole image at its original proportions: no crop, no distortion
+    object-fit: contain;
     display: block;
   }
 
   .card__teaser {
     aspect-ratio: 3 / 2;
     overflow: hidden;
+    background: #f5f8fa;
   }
 
   .card__teaser--fallback {
@@ -587,7 +589,9 @@ h1, h2, h3, h4, h5, h6,
     img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
+      padding: 1rem;
+      box-sizing: border-box;
     }
   }
 

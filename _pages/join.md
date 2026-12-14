@@ -13,7 +13,7 @@ OPERA is a research group at the [Institut des Géosciences de l'Environnement](
 {% assign positions = site.data.positions | where: "status", "open" %}
 
 {% if positions.size > 0 %}
-  {% include cards_grid.html items=positions %}
+  {% include cards_grid.html items=positions square=true %}
 {% else %}
 <p class="opera-notice">
   There are no open positions at the moment.

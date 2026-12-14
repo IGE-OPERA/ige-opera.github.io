@@ -524,28 +524,6 @@ h1, h2, h3, h4, h5, h6,
   }
 }
 
-// Publication venue teaser (journal logo or typographic badge)
-
-.pub-card .card__teaser {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, rgba($info-color, 0.10), rgba($primary-color, 0.06));
-  padding: 1rem;
-}
-
-.pub-card__badge {
-  font-family: $header-font-family;
-  font-weight: 700;
-  font-size: 2.2rem;
-  line-height: 1.1;
-  letter-spacing: 0.01em;
-  color: rgba($primary-color, 0.7);
-  text-align: center;
-  overflow-wrap: anywhere;
-  max-width: 92%;
-}
-
 // -- Horizontal row cards (projects / software / publications / outreach) ----
 // On desktop, each item occupies a full-width row: image left, text right.
 // Narrow screens keep the stacked card layout.

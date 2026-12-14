@@ -624,3 +624,19 @@ h1, h2, h3, h4, h5, h6,
     max-width: 100%;
   }
 }
+
+// Monogram fallback for members without a photo (keeps the grid aligned)
+.layout--people .feature__wrapper .archive__item-teaser--monogram {
+  align-items: center;
+  background: linear-gradient(135deg, rgba($info-color, 0.16), rgba($primary-color, 0.10));
+  border-bottom: 1px solid rgba(36, 49, 60, 0.06);
+  width: 100%;
+
+  .card__monogram {
+    font-family: $header-font-family;
+    font-size: 3rem;
+    font-weight: 700;
+    color: rgba($primary-color, 0.65);
+    line-height: 1;
+  }
+}

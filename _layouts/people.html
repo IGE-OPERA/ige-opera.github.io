@@ -48,10 +48,12 @@ layout: default
         {% endif %}
 
         {% assign active_members = site.people | where: 'status', "active" | sort: "sort_display" | reverse %}
+        {% assign visitor_members = site.people | where: 'status', "visitor" %}
         {% assign alumni_members = site.people | where: 'status', "alumn" %}
 
         {% include people_row people=active_members label="People" %}
-        {% include people_row people=alumni_members label="Alumni" %}
+        {% include people_row people=visitor_members label="Visitors" %}
+        {% include people_row people=alumni_members label="Past members" photos=false %}
 
         {{ content }}
 

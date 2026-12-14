@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Schematic: Earth system components arranged as a 1D column, coupled through a common API, with external tools connected to the same coupler">
+  <rect width="960" height="540" fill="#ffffff"/>
+
+  <!-- Earth system components, stacked as a 1D column -->
+  <g font-family="sans-serif" font-size="30" font-weight="bold" fill="#24313C">
+
+    <rect x="90" y="64" width="320" height="92" rx="14" fill="#EAF2F8" stroke="#37699E" stroke-width="5"/>
+    <text x="120" y="121">atmosphere</text>
+    <!-- cloud icon -->
+    <path d="M 300 108 a 16 16 0 0 1 30 -6 a 13 13 0 0 1 24 6 z" fill="none" stroke="#578BBD" stroke-width="5" stroke-linejoin="round"/>
+
+    <rect x="90" y="224" width="320" height="92" rx="14" fill="#D6E4F0" stroke="#37699E" stroke-width="5"/>
+    <text x="120" y="281">sea ice</text>
+    <!-- ice floes icon -->
+    <rect x="298" y="254" width="30" height="18" rx="6" fill="#ffffff" stroke="#578BBD" stroke-width="4"/>
+    <rect x="334" y="266" width="22" height="16" rx="5" fill="#ffffff" stroke="#578BBD" stroke-width="4"/>
+
+    <rect x="90" y="384" width="320" height="92" rx="14" fill="#B7CFE4" stroke="#37699E" stroke-width="5"/>
+    <text x="120" y="441">ocean</text>
+    <!-- waves icon -->
+    <g fill="none" stroke="#578BBD" stroke-width="5" stroke-linecap="round">
+      <path d="M 296 424 c 8 -8, 16 -8, 24 0 c 8 8, 16 8, 24 0"/>
+      <path d="M 296 444 c 8 -8, 16 -8, 24 0 c 8 8, 16 8, 24 0"/>
+    </g>
+  </g>
+
+  <!-- coupler / API spine -->
+  <rect x="640" y="70" width="50" height="400" rx="25" fill="#37699E"/>
+  <text x="665" y="270" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff" letter-spacing="2" transform="rotate(-90 665 270)">coupler &#183; API</text>
+
+  <!-- connectors: components to spine -->
+  <g stroke="#578BBD" stroke-width="6">
+    <line x1="410" y1="110" x2="640" y2="110"/>
+    <line x1="410" y1="270" x2="640" y2="270"/>
+    <line x1="410" y1="430" x2="640" y2="430"/>
+  </g>
+
+  <!-- external tools on the same spine -->
+  <line x1="690" y1="194" x2="790" y2="194" stroke="#E07B39" stroke-width="6"/>
+  <rect x="790" y="150" width="150" height="88" rx="14" fill="#ffffff" stroke="#E07B39" stroke-width="5"/>
+  <text x="865" y="202" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#24313C">ML tools</text>
+
+  <line x1="690" y1="374" x2="790" y2="374" stroke="#578BBD" stroke-width="6"/>
+  <rect x="790" y="330" width="150" height="88" rx="14" fill="#ffffff" stroke="#578BBD" stroke-width="5"/>
+  <text x="865" y="372" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#24313C">monitoring</text>
+</svg>

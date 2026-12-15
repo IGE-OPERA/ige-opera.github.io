@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Schematic: people from geosciences, observations, artificial intelligence, computer science and applied maths converging into a shared OPERA workspace">
+  <rect width="960" height="540" fill="#ffffff"/>
+
+  <defs>
+    <marker id="md-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#578BBD"/>
+    </marker>
+    <clipPath id="md-workspace">
+      <path d="M 300 250 C 310 160, 420 120, 500 125 C 600 130, 680 170, 690 240 C 700 310, 640 400, 520 415 C 400 430, 290 400, 280 330 C 276 295, 292 275, 300 250 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- shared workspace -->
+  <path d="M 300 250 C 310 160, 420 120, 500 125 C 600 130, 680 170, 690 240 C 700 310, 640 400, 520 415 C 400 430, 290 400, 280 330 C 276 295, 292 275, 300 250 Z"
+        fill="#CFE2F3" stroke="#578BBD" stroke-width="6"/>
+
+  <!-- directions in the workspace -->
+  <g clip-path="url(#md-workspace)" stroke="#A3B7C6" stroke-width="7" opacity="0.55" stroke-linecap="round">
+    <line x1="320" y1="390" x2="590" y2="170"/>
+    <line x1="390" y1="410" x2="660" y2="190"/>
+    <line x1="460" y1="428" x2="730" y2="208"/>
+  </g>
+
+  <text x="485" y="285" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" letter-spacing="3" fill="#174770">OPERA</text>
+
+  <!-- disciplines converging into the workspace -->
+  <g fill="none" stroke="#578BBD" stroke-width="7" stroke-linecap="round">
+    <line x1="155" y1="112" x2="360" y2="200" marker-end="url(#md-arrow)"/>
+    <line x1="805" y1="112" x2="615" y2="175" marker-end="url(#md-arrow)"/>
+    <line x1="137" y1="325" x2="292" y2="305" marker-end="url(#md-arrow)"/>
+    <line x1="823" y1="325" x2="668" y2="305" marker-end="url(#md-arrow)"/>
+    <line x1="480" y1="463" x2="480" y2="418" marker-end="url(#md-arrow)"/>
+  </g>
+
+  <g fill="#ffffff" stroke="#174770" stroke-width="5">
+    <circle cx="140" cy="100" r="13"/>
+    <circle cx="820" cy="100" r="13"/>
+    <circle cx="120" cy="330" r="13"/>
+    <circle cx="840" cy="330" r="13"/>
+    <circle cx="480" cy="478" r="13"/>
+  </g>
+
+  <g font-family="sans-serif" font-size="24" font-weight="bold" fill="#24313C" text-anchor="middle">
+    <text x="140" y="58">Geosciences</text>
+    <text x="820" y="58">Observations</text>
+    <text x="120" y="375">Artificial Intelligence</text>
+    <text x="840" y="375">Computer Science</text>
+    <text x="480" y="522">Applied maths</text>
+  </g>
+</svg>

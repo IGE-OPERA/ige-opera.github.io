@@ -304,6 +304,56 @@ h1, h2, h3, h4, h5, h6,
   }
 }
 
+// -- Content page header (research) ---------------------------------
+
+.opera-page-header {
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 3.2rem 2rem 1.5rem;
+
+  .opera-page-header__title {
+    font-family: $header-font-family;
+    font-size: 2.4rem;
+    line-height: 1.15;
+    font-weight: 700;
+    color: #1d2b36;
+    letter-spacing: -0.01em;
+    margin-bottom: 1rem;
+  }
+
+  .opera-page-header__lead {
+    max-width: 44rem;
+    font-size: 1.12rem;
+    line-height: 1.65;
+    color: $text-color;
+    margin-bottom: 0.6rem;
+
+    strong {
+      color: $primary-color;
+      font-weight: 600;
+    }
+  }
+
+  .opera-page-header__figure {
+    margin: 1.6rem auto 0.5rem;
+    max-width: 46rem;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    figcaption {
+      text-align: center;
+      font-size: 0.78rem;
+      color: $muted-text-color;
+      margin-top: 0.4rem;
+      letter-spacing: 0.02em;
+    }
+  }
+}
+
 // -- Home sections / bands / news ----------------------------------
 
 .opera-section {

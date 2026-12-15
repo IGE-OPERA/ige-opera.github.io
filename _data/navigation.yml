@@ -1,10 +1,10 @@
 main:
   - title: "Home"
     url: /.
-  - title: "People"
-    url: /people/
   - title: "Research"
     url: /research/
+  - title: "People"
+    url: /people/
   - title: "Projects"
     url: /projects/
   - title: "Software"

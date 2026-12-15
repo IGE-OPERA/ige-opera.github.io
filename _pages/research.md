@@ -19,12 +19,6 @@ excerpt: "Open computational earth and climate science research"
     each other, and build together the numerical systems that carry climate research.
   </p>
 
-  <figure class="opera-page-header__figure">
-    <img src="{{ '/assets/images/research/multidisciplinarity.svg' | relative_url }}"
-         alt="People from geosciences, observations, artificial intelligence, computer science and applied maths converging into a shared OPERA workspace">
-    <figcaption>A shared workspace where disciplines meet.</figcaption>
-  </figure>
-
 </section>
 
 <section class="opera-section opera-section--themes">

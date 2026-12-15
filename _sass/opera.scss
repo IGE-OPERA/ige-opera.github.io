@@ -333,25 +333,6 @@ h1, h2, h3, h4, h5, h6,
       font-weight: 600;
     }
   }
-
-  .opera-page-header__figure {
-    margin: 1.6rem auto 0.5rem;
-    max-width: 46rem;
-
-    img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    figcaption {
-      text-align: center;
-      font-size: 0.78rem;
-      color: $muted-text-color;
-      margin-top: 0.4rem;
-      letter-spacing: 0.02em;
-    }
-  }
 }
 
 // -- Home sections / bands / news ----------------------------------

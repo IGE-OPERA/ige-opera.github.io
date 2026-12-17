@@ -7,13 +7,14 @@ Required Keywords:
 - `firstname`: First name
 - `pub_id`: String to identify person in the bibliography
 - `role`: Person's role in the group listed in the People page
-- `status`: *active* or *alumn*
+- `status`: *active*, *visitor* (current visitors) or *alumn* (past members)
 - `sort_display`: order to display person on the People page (highest to lowest). Several people can have the same number.
 - `image_path`: Person's image. Should be square. Can use otter image (/assests/images/people/otter.jpg).
 
 Optional Keywords:
 - `website`: Linked to name on the People page
 - `pronouns`
+- `visitor: true` for past visitors — adds "(visitor)" after the name in Past members (rendered without photos)
 
 Example:
 ```

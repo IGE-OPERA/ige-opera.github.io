@@ -1,0 +1,38 @@
+{% comment %}
+  OPERA home hero: minimal landing banner, reversed colors (deep blue
+  background, white text). Content stays short on purpose — the landing
+  page carries only a generic title and a short description of the group.
+{% endcomment %}
+
+<section class="opera-hero">
+  <div class="opera-hero__inner">
+
+    <p class="opera-hero__eyebrow">OPERA research group · IGE Grenoble</p>
+
+    <h1 class="opera-hero__title">
+      Open computational earth and climate science
+    </h1>
+
+    <p class="opera-hero__lead">
+      An <strong>interdisciplinary team</strong> studying the <strong>atmosphere</strong>, the
+      <strong>ocean</strong> and the <strong>cryosphere</strong>
+      <strong>in the context of climate change</strong> —
+      developing the models, methods and open tools for science and society.
+    </p>
+
+    <p class="opera-hero__notion">
+      Navigating the ongoing transformation of computational earth science by improving the
+      numerical systems that carry our field — keeping them
+      <strong>open</strong>, <strong>grounded in science</strong>, and <strong>in service of society</strong>.
+    </p>
+
+    <p class="opera-hero__actions">
+      <a href="{{ '/research/' | relative_url }}" class="btn btn--primary btn--large">Explore our research</a>
+      <a href="{{ '/join/' | relative_url }}" class="btn btn--outline btn--large">Join us</a>
+    </p>
+
+  </div>
+
+  {% include opera/climate_stripes.html %}
+
+</section>

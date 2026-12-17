@@ -1,6 +1,8 @@
 main:
   - title: "Home"
     url: /.
+  - title: "Research"
+    url: /research/
   - title: "People"
     url: /people/
   - title: "Projects"
@@ -11,5 +13,5 @@ main:
     url: /publications/
   - title: "Outreach"
     url: /outreach/
-  - title: "Team Meetings"
-    url: /meetings/
+  - title: "Join us"
+    url: /join/

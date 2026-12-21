@@ -3,9 +3,11 @@ title: " "
 permalink: /publications/
 layout: opera
 ---
+
 # Publications
 
-[Find us on Zenodo](https://zenodo.org/communities/ige-opera/records?q=&l=list&p=1&s=10&sort=newest)
+Our papers are synchronised automatically from the group's
+[Zotero library](https://www.zotero.org/groups/6427155/library) and archived in the
+[IGE-OPERA community on Zenodo](https://zenodo.org/communities/ige-opera/records?q=&l=list&p=1&s=10&sort=newest).
 
-{% bibliography %}
-
+{% include opera/pubs_grid.html items=site.data.publications %}

@@ -1,0 +1,16 @@
+# Home page method cards. Design-level content: edit here.
+
+- title: "Improving community models"
+  excerpt: "Development, calibration, evaluation and uncertainty quantification of process-based models."
+  image_path: "/assets/images/home/calibrate.png"
+  alt: "Model calibration schematic"
+
+- title: "Exploring emerging approaches"
+  excerpt: "Differentiable programming, neural data assimilation, probabilistic programming."
+  image_path: "/assets/images/home/methods-datadriven.svg"
+  alt: "Schematic: a PDE model and a neural network exchanging data and learned terms"
+
+- title: "Enhancing software systems design"
+  excerpt: "Modularity, interoperability, and APIs of geoscientific models."
+  image_path: "/assets/images/home/methods-design.svg"
+  alt: "Schematic: Earth system components coupled through a common API"

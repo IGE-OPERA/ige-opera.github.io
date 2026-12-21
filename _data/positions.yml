@@ -1,0 +1,16 @@
+# Open positions of the OPERA group, newest first.
+# Maintained via the Grist content database (see scripts/sync_grist.py).
+# Fields: title, type (PhD|Postdoc|Internship|Engineer...), excerpt, url,
+#         contact, deadline (optional), status (open|filled)
+#
+# An empty list renders the "no open positions" state on the Join us page
+
+- title: "PhD position (SIDERAL)"
+  type: "PhD"
+  excerpt: "PhD position opening soon within the SIDERAL project — physics-informed machine learning and statistical modelling for paleomagnetism. **Contact [Facundo Sapienza](https://facusapienza.org) to apply.**"
+  status: "open"
+
+- title: "Postdoc position (SIDERAL)"
+  type: "Postdoc"
+  excerpt: "Postdoctoral position opening soon within the SIDERAL project — physics-informed machine learning and statistical modelling for paleomagnetism. **Contact [Facundo Sapienza](https://facusapienza.org) to apply.**"
+  status: "open"

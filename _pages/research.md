@@ -1,0 +1,82 @@
+---
+title: " "
+permalink: /research/
+layout: opera-home
+excerpt: "Open computational earth and climate science research"
+---
+
+<section class="opera-page-header">
+
+  <h1 class="opera-page-header__title">Research</h1>
+
+  <p class="opera-page-header__lead">
+    OPERA does open computational earth and climate science.
+  </p>
+  <p class="opera-page-header__lead">
+    The group is built as a <strong>space for interdisciplinary science</strong>: people from
+    <strong>geosciences</strong>, <strong>observations</strong>, <strong>artificial intelligence</strong>,
+    <strong>computer science</strong> and <strong>applied mathematics</strong> work side by side, learn from
+    each other, and build together the numerical systems that carry climate research.
+  </p>
+
+</section>
+
+<section class="opera-section opera-section--themes">
+
+  <h2 class="opera-section__title">Research themes</h2>
+  <p class="opera-section__lead">
+    Three components of the Earth system, studied <strong>in the context of climate change</strong> —
+    from process understanding to models, data and predictions.
+  </p>
+
+  {% include cards_grid.html items=site.data.themes %}
+
+</section>
+
+<section class="opera-section opera-section--methods">
+
+  <h2 class="opera-section__title">Advancing computational methods</h2>
+  <p class="opera-section__lead">
+    We improve the process-based community models that carry our science; we explore emerging
+    approaches — differentiable programming, neural data assimilation, probabilistic programming;
+    and we enhance the design of the software systems behind them.
+  </p>
+
+  {% include cards_grid.html items=site.data.methods %}
+
+</section>
+
+<section class="opera-section opera-section--satellite">
+
+  <h2 class="opera-section__title">Satellite projects</h2>
+  <p class="opera-section__lead">
+    Beyond climate science, satellite projects grow new research lines from within the
+    group — opened by OPERA members with their own partners and funding.
+  </p>
+
+  {% include cards_grid.html items=site.data.satellite_projects square=true %}
+
+</section>
+
+<section class="opera-section opera-section--open">
+
+  <h2 class="opera-section__title">Open science</h2>
+  <p class="opera-section__lead">
+    Everything above comes with a commitment to <strong>open source and reproducibility</strong>:
+    our in-house software is developed on
+    <a href="https://github.com/IGE-OPERA" target="_blank" rel="noopener">GitHub</a>, our experiment
+    descriptions are reproducible by design, and we regularly assess the reproducibility of the
+    science we publish.
+  </p>
+
+</section>
+
+<section class="opera-band opera-band--cta">
+
+  <h2 class="opera-band__title">Open science, open tools, open group.</h2>
+  <p class="opera-band__actions">
+    <a href="{{ '/publications/' | relative_url }}" class="btn btn--primary btn--large">Our publications</a>
+    <a href="{{ '/software/' | relative_url }}" class="btn btn--outline btn--large">Our software</a>
+  </p>
+
+</section>

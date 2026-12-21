@@ -2,7 +2,7 @@
 {% assign label = include.label | default: "People" %}
 
 {% if people.size > 0 %}
-  <h1 id="{{ label }}">{{ label }}</h1>
+  <h1 id="{{ label | slugify }}">{{ label }}</h1>
 
   <div class="feature__wrapper">
       {% for person in people %}
@@ -10,10 +10,16 @@
           {% assign person_name = person.firstname | append: last_name %}
           <div class="feature__item{% if include.type %}--{{ include.type }}{% endif %}">
               <div class="archive__item">
-                  {% if person.image_path %}
+                  {% if include.photos != false and person.image_path %}
                   <div class="archive__item-teaser">       
                       <img src="{{ person.image_path | relative_url }}"
                           alt="{% if person.alt %}{{ person.alt }}{% endif %}">                   
+                  </div>
+                  {% elsif include.photos != false %}
+                  {% assign ini1 = person.firstname | slice: 0, 1 %}
+                  {% assign ini2 = person.lastname | slice: 0, 1 %}
+                  <div class="archive__item-teaser archive__item-teaser--monogram">
+                      <span class="card__monogram">{{ ini1 | upcase }}{{ ini2 | upcase }}</span>
                   </div>
                   {% endif %}
           
@@ -22,7 +28,7 @@
                       {% if person.website %}
                           <a href="{{ person.website }}">
                       {% endif %}
-                          <div class="archive__item-excerpt"> <b> {{ person_name }} </b></div>
+                          <div class="archive__item-excerpt"> <b> {{ person_name }}{% if person.visitor %} (visitor){% endif %} </b></div>
                       {%if person.website %}
                       </a>
                       {% endif %}

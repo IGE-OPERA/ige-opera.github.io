@@ -50,11 +50,11 @@ excerpt: "Open computational earth and climate science research"
 
   <h2 class="opera-section__title">Satellite projects</h2>
   <p class="opera-section__lead">
-    Beyond the Earth system core, satellite projects grow new research lines from within the
+    Beyond climate science, satellite projects grow new research lines from within the
     group — opened by OPERA members with their own partners and funding.
   </p>
 
-  {% include cards_grid.html items=site.data.satellite_projects %}
+  {% include cards_grid.html items=site.data.satellite_projects square=true %}
 
 </section>
 

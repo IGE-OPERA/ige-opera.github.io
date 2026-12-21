@@ -37,22 +37,24 @@ excerpt: "Open computational earth and climate science research"
 
   <h2 class="opera-section__title">Advancing computational methods</h2>
   <p class="opera-section__lead">
-    We develop, calibrate and evaluate process-based community models; we explore data-driven and
-    hybrid approaches; and we rethink the design of the numerical systems that carry our science.
+    We improve the process-based community models that carry our science; we explore emerging
+    approaches — differentiable programming, neural data assimilation, probabilistic programming;
+    and we enhance the design of the software systems behind them.
   </p>
 
   {% include cards_grid.html items=site.data.methods %}
 
 </section>
 
-<section class="opera-band opera-band--emerging">
+<section class="opera-section opera-section--satellite">
 
-  <h2 class="opera-band__title">Emerging activities</h2>
-  <p class="opera-band__text">
-    Beyond climate, OPERA is opening a new domain: statistical modelling for
-    <strong>paleomagnetism</strong>, with
-    <a href="{{ '/people/' | relative_url }}">Facundo Sapienza</a> and the SIDERAL project.
+  <h2 class="opera-section__title">Satellite projects</h2>
+  <p class="opera-section__lead">
+    Beyond the Earth system core, satellite projects grow new research lines from within the
+    group — opened by OPERA members with their own partners and funding.
   </p>
+
+  {% include cards_grid.html items=site.data.satellite_projects %}
 
 </section>
 

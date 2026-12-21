@@ -32,7 +32,7 @@ community_models:
   - image_path: "/assets/images/software/odinn.jpg"
     title: "ODINN.jl"
     excerpt: "OPERA contributes to ODINN.jl, open-source glacier evolution modelling with neural differential equations — physics-informed machine learning in Julia."
-    url: "https://github.com/ODINN-SciML/ODINN.jl"
+    url: "https://odinn.science/"
     btn_label: "Learn more"
 
 opera_software:

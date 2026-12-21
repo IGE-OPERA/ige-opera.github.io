@@ -55,3 +55,10 @@ The ODINN.jl sticker on the software page is from the
 [ODINN.jl repository](https://github.com/ODINN-SciML/ODINN.jl)
 (`plots/ODINN_sticker_original.png`), white margins trimmed, centred on a
 white plate.
+
+### ACCESS-ESM model diagram
+
+The ACCESS-ESM diagram on the research page is © [ACCESS-NRI](https://www.access-nri.org.au),
+obtained from the
+[Earth System Model (ACCESS-ESM) page](https://www.access-nri.org.au/models/earth-system-model-esm/)
+(`ACCESS-ESM-Model-New.png`).

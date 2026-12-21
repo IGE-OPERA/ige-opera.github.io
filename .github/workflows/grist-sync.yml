@@ -1,7 +1,10 @@
 name: Sync content from Grist
 on:
-  schedule:
-    - cron: "0 5 * * *"
+  # Daily cron disabled until the Grist content database and the
+  # GRIST_DOC_ID / GRIST_API_KEY secrets exist (the script fails without
+  # them). Re-enable by uncommenting the two lines below.
+  # schedule:
+  #   - cron: "0 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write

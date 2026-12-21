@@ -10,7 +10,7 @@ excerpt: "Open computational earth and climate science research"
   <h1 class="opera-page-header__title">Research</h1>
 
   <p class="opera-page-header__lead">
-    OPERA does open computational earth and climate science, in the context of climate change.
+    OPERA does open computational earth and climate science.
   </p>
   <p class="opera-page-header__lead">
     The group is built as a <strong>space for interdisciplinary science</strong>: people from
